@@ -1,2 +1,13 @@
-# smart-contact-management-system
-Built a Contact Management System using Python &amp; Streamlit with JSON-based persistent storage.
+
+# Smart Contact Management System
+A Contact Management System built using:
+
+- Python (CLI version)
+- Streamlit (Web App version)
+- JSON for data storage
+
+## Features
+- Add Contact
+- Delete Contact
+- Search Contact
+- Persistent storage using JSON
